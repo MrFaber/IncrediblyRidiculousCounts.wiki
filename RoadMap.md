@@ -1,16 +1,16 @@
 # Roadmap #
 
 Maybe:
-(Re-) Integration Ex Nihilo and Ex Compressum
-got removed: Balancing Issues
-(Re-) Integration Corpse Complex
-got removed: No XP after Login Issue
-Animal Fetch Quests
-A classic magic Mod
+* (Re-) Integration Ex Nihilo and Ex Compressum
+* got removed: Balancing Issues
+* (Re-) Integration Corpse Complex
+* got removed: No XP after Login Issue
+* Animal Fetch Quests
+* A classic magic Mod
 -------------
 Mar'22:
--Headhunterquests done
--Nearly Beta state overall
+* -Headhunterquests done
+* -Nearly Beta state overall
 – – – – – – – – – – – – – – – – – – –
 
 January-22:
