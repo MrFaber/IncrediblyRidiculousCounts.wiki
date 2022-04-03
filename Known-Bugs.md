@@ -2,5 +2,5 @@ Date | Problem | Solution/Comment
 
 ***
 1. 30.03.22 | Village Spawn Mod doesn't always work | This is due to partial Incompatibility with Village Names Mod, no Solution cause not packbreaking
-1. 30.03.22 | Curseforge Edition doesn't start | Curseforges prefers to (automatically) ship a broken version of MixinBootstrap-1.1.0 with my pack, which breaks the game. Solution: Replace the Version _MixinBootstrap-1.1.0 with the one from the MultiMC Edition or download a working one on ... Curseforge. Yea, I know.  
+2. 30.03.22 | ~~Curseforge Edition doesn't start | Curseforges prefers to (automatically) ship a broken version of MixinBootstrap-1.1.0 with my pack, which breaks the game. Solution: Replace the Version _MixinBootstrap-1.1.0 with the one from the MultiMC Edition or download a working one on ... Curseforge. Yea, I know.~~
 
