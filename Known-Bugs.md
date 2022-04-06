@@ -9,4 +9,4 @@ Date | Problem | Solution/Comment
 
 ***
 Server:
-1. Java Error while starting "server start.bat" |Java Location of "server start.bat" is currently an absolute link to my java 8 v311 Location |You need to replace ""C:\Program Files\Java\jre1.8.0_311\bin\java.exe" with just "java" to call your standard java installation or a specific java path to your installation
+1. Java Error while starting "server start.bat" |Java Location of "server start.bat" is currently an absolute link to my java 8 v311 Location |You need to replace ""C:\Program Files\Java\jre1.8.0_311\bin\java.exe" with just "java" to call your standard java installation or a specific java path to your installation | will be fixed in NEXT release
